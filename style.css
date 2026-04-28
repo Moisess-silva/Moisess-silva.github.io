@@ -1,0 +1,157 @@
+body {
+  display: grid;
+  justify-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f7f7;
+  gap: 60px;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  gap: 40px;
+}
+
+header nav ul {
+  display: flex;
+  gap: 10px;
+}
+header li a {
+  text-decoration: none;
+  color: #000;
+}
+header li {
+  list-style: none;
+  text-transform: uppercase;
+  padding: 15px 30px;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+li:hover {
+  border: 2px solid #ee2211;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+p {
+  font-size: 1.25rem;
+}
+
+.first-container,
+.second-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  max-width: 62.5rem;
+}
+
+.first-item,
+.second-container {
+  background-color: #fff;
+}
+
+.first-item {
+  display: grid;
+  justify-items: end;
+  align-content: center;
+  padding: 30px;
+  text-align: right;
+  position: relative;
+}
+
+.first-item a {
+  padding: 1rem 2rem;
+  color: #fff;
+  background: #ee2211;
+  text-decoration: none;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.first-item a:hover {
+  background-color: #900;
+}
+
+.first-item::before {
+  content: "";
+  position: absolute;
+  width: 4rem;
+  height: 0.25rem;
+  background: #ee2211;
+  top: 2rem;
+  right: -2rem;
+}
+
+.introducao-cover img{
+  object-fit: cover;
+  height: 100%;
+}
+
+.subtitulo {
+  background-image: url(./assets/onda.svg);
+}
+
+.subtitulo {
+  font-size: 4rem;
+  color: #b6b6b6;
+  text-transform: uppercase;
+  text-align: right;
+  padding: 40px;
+  align-self: center;
+  margin: 0;
+  word-break: break-all;
+}
+
+.second-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px 20px;
+  padding: 30px;
+  border-left: 4px solid transparent;
+  margin: 0;
+  align-items: center;
+}
+
+.second-item p {
+  grid-column: 2;
+  margin: 0px;
+  line-height: 1.3;
+}
+
+.second-container {
+  background-color: #f7f7f7;
+}
+
+.second-item:nth-child(even) {
+  background-color: #fff;
+}
+
+.second-item:hover {
+  border-left: 4px solid #ee2211;
+}
+
+footer {
+  text-align: center;
+  width: 100%;
+  padding: 40px;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1000px){
+    .second-container{
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    .subtitulo{
+      text-align: center;
+    }
+}
+
